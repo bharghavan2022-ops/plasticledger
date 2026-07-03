@@ -1,0 +1,15 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+numpy==1.26.4
+scipy==1.13.0
+scikit-learn==1.5.0
+# For production spectral/satellite processing:
+# rasterio==1.3.10
+# geopandas==0.14.4
+# sentinelhub==3.10.2
+# Py6S==1.9.2
+# segmentation-models-pytorch==0.3.3
+# torch==2.3.0
+# torchvision==0.18.0
+httpx==0.27.0
